@@ -8,7 +8,7 @@ Truco em duplas, com sinais, blefe e trapaças que podem ser flagradas. Para Win
 - **Sinais** para avisar o parceiro ou enganar a mesa.
 - **Mão leve:** espie uma carta ou troque uma das suas. Quem perceber o gesto pode flagrar, mas acusar errado custa 3 pontos.
 - **Contra bots**, sem internet, ou **online**, com amigos por código de sala ou com quem estiver na fila.
-- **Ranking e patentes**, de Pato a Zap, para quem cria uma conta grátis com e-mail ou Google. Só as partidas da fila com 4 pessoas valem pontos.
+- **Ranking e patentes**, de Pato a Zap, para quem cria uma conta grátis com e-mail ou Google. As partidas da fila valem pontos: mais com 4 pessoas, menos com bots completando a mesa.
 
 ![Partida](img/partida.jpg)
 
